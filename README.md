@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2FA8FF&height=220&section=header&text=Hi%20There,%20I'm%20Shreya!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CS%20%40%20KMIT%20%7C%20AI%2FML%20%26%20Software%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2FA8FF&height=220&section=header&text=Hi%20There,%20I'm%20Shreya!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CS%20%40%20KMIT%20%7C%20AI%2FML%20and%20Software%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2FA8FF&center=true&vCenter=true&width=700&lines=Building+Agentic+AI+Systems;90%25%2B+Accuracy+on+Real+Production+Pipelines;1st+Place+%40+VibeathonX+(500%2B+Teams);500%2B+DSA+Problems+Solved" alt="Typing SVG" />
 
